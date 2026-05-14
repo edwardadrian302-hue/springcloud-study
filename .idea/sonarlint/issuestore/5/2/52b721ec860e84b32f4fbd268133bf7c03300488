@@ -1,0 +1,10 @@
+
+t
+java:S3776"RRefactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.(ÍÅğŞùÿÿÿÿ8º¸˜¾1
+L
+java:S1172"*Remove this unused method parameter "key".(ÍÅğŞùÿÿÿÿ8Ë¸˜¾1
+X	java:S1256"<This block of commented-out lines of code should be removed.(ó†ó”8Ğ¸˜¾1
+T
+java:S1135["2Complete the task associated to this TODO comment.(» æÿÿÿÿÿ8Ú¸˜¾1
+Y
+java:S2589"7Remove this expression which always evaluates to "true"(è›˜¨ûÿÿÿÿ8§»˜¾1
